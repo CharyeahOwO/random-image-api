@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test *)",
+      "Bash(npm audit *)",
+      "Bash(gh pr *)",
+      "Bash(npm outdated *)",
+      "Bash(npm run *)",
+      "Bash(git -C \"D:/AI/01_工作区Github/nyaovo-random-image-api\" status --short)",
+      "Bash(git -C \"D:/AI/01_工作区Github/nyaovo-random-image-api\" log --oneline -5)"
+    ]
+  }
+}

@@ -138,6 +138,16 @@ npm start               # 或 npm run dev 热更新
 
 默认账号 `admin`，默认密码 `changeme`。
 
+### Cloudflare Worker + R2 公开 API
+
+如果只想把随机图公开访问迁移到 Cloudflare，保留现有后台和 Docker 部署不变，可以使用新增的 Worker + R2 方案：
+
+- Worker 代码和 Wrangler 配置位于 [`cloudflare/`](./cloudflare/)
+- 迁移脚本：`npm run cloudflare:manifest`
+- 部署说明见 [`cloudflare/README.md`](./cloudflare/README.md)
+
+第一阶段只承载 `/image/api/...` 和 `/image/images/...` 的公开访问能力，后台管理仍使用当前 Express 项目。
+
 ## 环境变量
 
 | 变量 | 默认值 | 说明 |

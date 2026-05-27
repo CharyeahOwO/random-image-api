@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "basePath": "/image",
+  "imageKeyPrefix": "images",
+  "imageCount": 2,
+  "galleryCount": 1,
+  "galleries": [
+    {
+      "name": "anime",
+      "label": "Anime",
+      "total": 2,
+      "pc": 1,
+      "mobile": 1
+    }
+  ],
+  "images": [
+    {
+      "key": "images/anime/pc/001.webp",
+      "path": "/image/images/anime/pc/001.webp",
+      "gallery": "anime",
+      "device": "pc",
+      "filename": "001.webp",
+      "size": 123456,
+      "width": 1920,
+      "height": 1080,
+      "type": "webp",
+      "mtimeMs": 1710000000000
+    },
+    {
+      "key": "images/anime/mobile/001.webp",
+      "path": "/image/images/anime/mobile/001.webp",
+      "gallery": "anime",
+      "device": "mobile",
+      "filename": "001.webp",
+      "size": 123456,
+      "width": 1080,
+      "height": 1920,
+      "type": "webp",
+      "mtimeMs": 1710000000000
+    }
+  ],
+  "generatedAt": "2026-05-27T00:00:00.000Z"
+}

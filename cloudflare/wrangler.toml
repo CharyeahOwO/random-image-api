@@ -1,0 +1,16 @@
+name = "nyaovo-random-image-api-worker"
+main = "./worker.js"
+compatibility_date = "2026-05-27"
+workers_dev = true
+
+[vars]
+BASE_PATH = "/image"
+MANIFEST_KEY = "manifest.json"
+IMAGE_KEY_PREFIX = "images"
+MANIFEST_CACHE_SECONDS = "60"
+STATIC_CACHE_SECONDS = "31536000"
+# PUBLIC_BASE_URL = "https://img.example.com"
+
+[[r2_buckets]]
+binding = "IMAGE_BUCKET"
+bucket_name = "nyaovo-random-images"

@@ -157,6 +157,10 @@ public/images/**
 !public/images/**/.gitkeep
 .tmp-uploads/
 
+# Cloudflare local/generated files
+cloudflare/manifest.json
+cloudflare/.dev.vars*
+
 # Test screenshots
 *.png
 !public/images/**/*.png
