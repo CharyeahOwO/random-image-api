@@ -148,6 +148,16 @@ npm start               # 或 npm run dev 热更新
 
 第一阶段只承载 `/image/api/...` 和 `/image/images/...` 的公开访问能力，后台管理仍使用当前 Express 项目。
 
+### EdgeOne Pages + Edge Functions 公开 API
+
+如果主要面向国内访问加速，或想用腾讯云 EdgeOne Pages 做轻量公开访问层，可以使用新增的 EdgeOne 方案：
+
+- EdgeOne 代码、Pages 配置和文档位于 [`edgeone/`](./edgeone/)
+- 迁移脚本：`npm run edgeone:manifest`
+- 部署说明见 [`edgeone/README.md`](./edgeone/README.md)
+
+第一阶段只迁移随机图、图库列表、图片列表、统计和健康检查等公开接口；后台管理仍继续使用当前 Express 项目。
+
 ## 环境变量
 
 | 变量 | 默认值 | 说明 |

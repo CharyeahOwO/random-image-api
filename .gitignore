@@ -161,6 +161,11 @@ public/images/**
 cloudflare/manifest.json
 cloudflare/.dev.vars*
 
+# EdgeOne local/generated files
+edgeone/public/image/manifest.json
+edgeone/public/image/images/**
+!edgeone/public/image/images/.gitkeep
+
 # Test screenshots
 *.png
 !public/images/**/*.png

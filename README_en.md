@@ -139,6 +139,16 @@ npm start               # or npm run dev for hot reload
 
 Default credentials: `admin` / `changeme`.
 
+### EdgeOne Pages + Edge Functions Public API
+
+For Tencent Cloud EdgeOne Pages deployment and mainland China acceleration, use the standalone EdgeOne version:
+
+- EdgeOne code, Pages config, and docs live in [`edgeone/`](./edgeone/)
+- Migration script: `npm run edgeone:manifest`
+- Deployment guide: [`edgeone/README.md`](./edgeone/README.md)
+
+This first stage only migrates public endpoints such as random image, galleries, list, stats, and health checks. The admin panel remains on the current Express app.
+
 ## Environment Variables
 
 | Variable | Default | Description |

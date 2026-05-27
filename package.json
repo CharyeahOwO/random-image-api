@@ -9,6 +9,7 @@
     "dev": "node --watch src/index.js",
     "check": "node --check src/index.js",
     "cloudflare:manifest": "node cloudflare/scripts/generate-manifest.js",
+    "edgeone:manifest": "node edgeone/scripts/generate-manifest.js",
     "test": "vitest run",
     "test:watch": "vitest"
   },
