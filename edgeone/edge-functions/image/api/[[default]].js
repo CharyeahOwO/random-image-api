@@ -1,3 +1,4 @@
+import embeddedManifest from './manifest-data.js';
 const DEFAULT_BASE_PATH = '/image';
 const DEFAULT_MANIFEST_CACHE_SECONDS = 60;
 const DEFAULT_STATIC_CACHE_SECONDS = 31536000;
@@ -271,6 +272,10 @@ async function parseManifestJson(source, text) {
 async function fetchManifestJson(request, env, source) {
   if (env.MANIFEST_JSON) {
     return parseManifestJson(source, env.MANIFEST_JSON);
+  }
+
+  if (embeddedManifest) {
+    return embeddedManifest;
   }
 
   const response = await fetch(source, {
